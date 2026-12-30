@@ -8,11 +8,11 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/DogukanBallioglu/RevaWay-indir/releases/latest/download/RevaWay-Windows-x64.zip"><strong>Windows x64 için indir (.zip)</strong></a>
+  <a href="https://github.com/DogukanBallioglu/RevaWay/releases/latest/download/RevaWay-Windows-x64.zip"><strong>Windows x64 için indir (.zip)</strong></a>
   &nbsp; · &nbsp;
-  <a href="https://github.com/DogukanBallioglu/RevaWay-indir/releases/latest">Sürüm notları</a>
+  <a href="https://github.com/DogukanBallioglu/RevaWay/releases/latest">Sürüm notları</a>
   &nbsp; · &nbsp;
-  <a href="https://github.com/DogukanBallioglu/RevaWay-indir/releases/latest/download/SHA256SUMS.txt">SHA-256</a>
+  <a href="https://github.com/DogukanBallioglu/RevaWay/releases/latest/download/SHA256SUMS.txt">SHA-256</a>
 </p>
 
 ![RevaWay Kontrol ekranında etkin profil, DNS sağlayıcısı ve ağ adaptörü](images/kontrol.png)
@@ -100,6 +100,6 @@ Sonucun aynı sürüme ait `SHA256SUMS.txt` içindeki değerle eşleştiğini ko
 
 ---
 
-Bu depo RevaWay’in Windows paketlerini ve kullanım rehberini içerir. Önceki sürümlere [Sürümler](https://github.com/DogukanBallioglu/RevaWay-indir/releases) sayfasından ulaşabilirsiniz.
+Bu depo RevaWay’in Windows paketlerini ve kullanım rehberini içerir. Önceki sürümlere [Sürümler](https://github.com/DogukanBallioglu/RevaWay/releases) sayfasından ulaşabilirsiniz.
 
 [WinDivert 2.2.2-A](https://reqrypt.org/windivert.html) bileşenleri LGPLv3 kapsamında dağıtılır. [WinDivert kaynak kodu](https://github.com/basil00/WinDivert/tree/v2.2.2) ve paketteki `bin/WinDivert-LICENSE.txt` dosyası lisans bilgilerini içerir.
