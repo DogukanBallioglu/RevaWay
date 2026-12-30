@@ -3,8 +3,8 @@
 </p>
 
 <p align="center">
-  <strong>Windows için ağ yönetimi ve bağlantı testi</strong><br>
-  DNS sağlayıcınızı seçin, DPI profillerini yönetin ve bir web sitesine bağlanırken hangi adımın geciktiğini görün.
+  <strong>RevaWay 0.4.2 · Windows için ağ yönetimi ve bağlantı testi</strong><br>
+  Bağlantı gecikmesini canlı izleyin, DNS ve DPI ayarlarınızı yönetin, web sitelerinin yanıt sürelerini ölçün.
 </p>
 
 <p align="center">
@@ -55,6 +55,18 @@ Sonucun aynı sürüme ait `SHA256SUMS.txt` içindeki değerle eşleştiğini ko
 > [!NOTE]
 > DPI filtresi tüm ağ adaptörlerinde çalışır. Etkinken UDP 53 DNS sorguları OpenDNS’e yönlendirilir. Bu durum yerel ağ adlarının çözülmesini etkileyebilir. Bu yönlendirmeyi istemiyorsanız DPI motorunu kapalı tutun.
 
+### Canlı grafiği nasıl okurum?
+
+**Kontrol** ekranındaki grafik son 60 saniyeyi gösterir. RevaWay saniyede bir `1.1.1.1` adresine ping gönderir. Sağ üstteki duraklatma düğmesiyle ölçüme ara verebilirsiniz. Bu işlem DNS tercihinizi değiştirmez.
+
+| Gösterge | Anlamı |
+| --- | --- |
+| Ping | Son isteğin gidip dönmesi için geçen süre (ms). |
+| Jitter | Ardışık yanıt süreleri arasındaki farkların mutlak değerlerinin ortalaması (ms). |
+| Kayıp | 900 ms içinde yanıt gelmeyen isteklerin yüzdesi. Grafikte bu noktalar boşlukla gösterilir. |
+
+Bu ölçüm yalnızca `1.1.1.1` bağlantısını kapsar. Bir web sitesinin açılış süresini incelemek için **URL Testi**’ni kullanın.
+
 ## 3. DNS sağlayıcısını değiştirin
 
 1. **Ağ Adaptörü** menüsünden ayarını değiştirmek istediğiniz bağlantıyı seçin.
@@ -97,6 +109,20 @@ Sonucun aynı sürüme ait `SHA256SUMS.txt` içindeki değerle eşleştiğini ko
 | Uygulama açılınca son profili otomatik başlat | RevaWay açıldığında son seçilen DPI profilini çalıştırır. |
 
 **DPI bileşenleri** bölümünde **Hazır** yazması dosyaların bulunduğunu gösterir. **Eksik** görürseniz ZIP dosyasının tamamını çıkardığınızdan emin olun.
+
+**Durdur** yalnızca DPI işlemini sonlandırır. Sistem tepsisindeki **Çıkış** uygulamayı kapatır ve bu klasörden yüklenen WinDivert sürücüsünü başka bir uygulama kullanmıyorsa durdurmayı dener.
+
+## 7. RevaWay’i kaldırın veya güncelleyin
+
+1. **Ayarlar → RevaWay’i kaldır** seçeneğini açın.
+2. **Kaldırmaya hazırla** düğmesine basın. RevaWay iki otomatik başlatma seçeneğini kapatır, DPI işlemini sonlandırır ve WinDivert kullanımını kontrol eder.
+3. **RevaWay kaldırılmaya hazır** mesajını gördüğünüzde **Çıkış**’ı seçin. Uygulama kapandıktan sonra yalnızca ZIP’ten çıkardığınız RevaWay klasörünü silin.
+
+![Ayarlar ekranında kaldırma onayı ve Vazgeç düğmesi](images/kaldirma.png)
+
+Dosyalar otomatik silinmez. Kayıtlı tercihler ve Windows DNS ayarları korunur. WinDivert kullanımdaysa ilgili uygulamayı kapatıp **Tekrar dene**’yi seçin. Sürücü kullanımı doğrulanamazsa RevaWay sürücüyü zorla durdurmaz.
+
+**Eski sürümden güncelliyorsanız** sistem tepsisinden **Çıkış**’ı seçin ve yeni ZIP’i ayrı bir klasöre çıkarın. Eski klasördeki `WinDivert64.sys` kilitliyse Windows ile otomatik başlatmayı kapatıp bilgisayarı yeniden başlatın. RevaWay’i açmadan önce eski klasörü silin.
 
 ---
 
